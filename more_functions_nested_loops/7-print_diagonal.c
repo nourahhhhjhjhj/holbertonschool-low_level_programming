@@ -2,7 +2,7 @@
 
 /**
  * print_diagonal - draws a diagonal line in the terminal
- * @n: the number of times to print \
+ * @n: the number of lines to draw
  */
 void print_diagonal(int n)
 {
