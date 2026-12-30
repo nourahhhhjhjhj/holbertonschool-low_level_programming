@@ -1,8 +1,13 @@
-#ifndef MAIN_H
-#define MAIN_H
+#include "main.h"
 
-int _isupper(int c);
-int _isdigit(int c);
-int mul(int a, int b);
+/**
+ * print_numbers - prints the numbers from 0 to 9
+ */
+void print_numbers(void)
+{
+	char c;
 
-#endif
+	for (c = '0'; c <= '9'; c++)
+		_putchar(c);
+	_putchar('\n');
+}
